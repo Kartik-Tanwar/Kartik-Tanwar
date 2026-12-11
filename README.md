@@ -8,7 +8,7 @@ Interested in Data Analysis and Software Development
 - SQL
 - Databases
 - C (Foundation)
-- C++ (getting started with it)
+- C++ 
 - Excel
 - HTML, CSS
 
